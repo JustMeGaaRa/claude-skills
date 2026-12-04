@@ -109,3 +109,6 @@ $RECYCLE.BIN/
 
 # Built Visual Studio Code Extensions
 *.vsix
+
+# autoharness
+.claude/autoharness
