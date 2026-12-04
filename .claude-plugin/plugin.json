@@ -1,0 +1,10 @@
+{
+  "name": "santas-workshop",
+  "version": "0.1.0",
+  "description": "A set of helper skills and agents to help with day-to-day tasks",
+  "author": {
+    "name": "JustMeGaaRa",
+    "email": "pavlo.hodysh@gmail.com"
+  },
+  "license": "MIT"
+}
